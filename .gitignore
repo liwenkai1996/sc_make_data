@@ -1,0 +1,11 @@
+*.jpg
+runs/
+src/runs/
+data/
+src/train/train
+src/datasets_tools
+src/train/module_train
+src/train/train
+src/train/soda_train_test
+src/train/xn_train_test
+src/calibration/test
