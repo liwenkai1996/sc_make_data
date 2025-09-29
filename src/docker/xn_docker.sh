@@ -11,7 +11,8 @@
 
 # # SSH 登录时禁用 DNS 查询以加快登录速度
 # sed -i 's/#UseDNS yes/UseDNS no/' /etc/ssh/sshd_config
-
+# sed -i '/^Port/ d' /etc/ssh/sshd_config  # 先删除已有Port配置
+# echo "Port 12222" >> /etc/ssh/sshd_config  # 添加新端口
 # mkdir -p /root/.ssh
 # chmod 700 /root/.ssh
 # 粘贴200的authorized_keys到/root/.ssh路径下
